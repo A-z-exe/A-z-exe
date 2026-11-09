@@ -1,5 +1,6 @@
 <h1 align="center">Hi, I'm Amirhossein Zarei (A-z-exe) 👋</h1>
-<p align="center">Android developer · Security & automation tools · Kotlin / Python</p>
+<p align="center">Security researcher · Android developer · Kotlin / Python / Kali tooling</p>
+<p align="center"><a href="https://a-z-exe.github.io/">a-z-exe.github.io</a></p>
 
 ---
 
@@ -37,6 +38,7 @@
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
+| [**BBT OS**](https://github.com/A-z-exe/bbt-os) | Installable Kali Linux overlay for bug bounty work: recon, web, AD, wireless, smart card and access tooling behind one launcher. | `Shell` |
 | [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters, pentesters and security researchers. | `Python` |
 | [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Generates temporary emails instantly with smart verification-code extraction and real-time monitoring. | `Python` |
 | [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | CLI tool that analyzes Android permissions from `AndroidManifest.xml`, detects dangerous permissions and calculates a risk score. | `Python` |
@@ -54,9 +56,10 @@
 
 ## 📫 Connect
 
-- Telegram: [@SchnellVPN](https://t.me/SchnellVPN)
+- Website: [a-z-exe.github.io](https://a-z-exe.github.io/)
 - GitHub: [@A-z-exe](https://github.com/A-z-exe)
-- Website: [a-z-exe.github.io/SchnellVPN](https://a-z-exe.github.io/SchnellVPN/)
+- SchnellVPN: [a-z-exe.github.io/SchnellVPN](https://a-z-exe.github.io/SchnellVPN/)
+- Telegram: [@SchnellVPN](https://t.me/SchnellVPN)
 
 ---
 
