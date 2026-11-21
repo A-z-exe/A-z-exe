@@ -1,6 +1,9 @@
-<h1 align="center">Hi, I'm Amirhossein Zarei (A-z-exe) 👋</h1>
-<p align="center">Security researcher · Android developer · Kotlin / Python / Kali tooling</p>
-<p align="center"><a href="https://a-z-exe.github.io/">a-z-exe.github.io</a></p>
+<h1 align="center">Amirhossein Zarei (امیرحسین زارعی) — A-z-exe 👋</h1>
+<p align="center">Security researcher · Bug bounty hunter · Android developer · Kotlin / Python / Kali Linux tooling</p>
+<p align="center"><a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> · <a href="https://a-z-exe.github.io/bbt-os/">BBT OS project page</a></p>
+
+<!-- SEO: full name variants and topic keywords for GitHub/search discovery -->
+<p align="center"><sub>Also known as Amir Hossein Zarei, امیرحسین زارعی, amirhosseinzarai, A-z-exe. Topics: bug bounty, penetration testing, Kali Linux, security automation, recon, Kotlin, Python, Android, VPN.</sub></p>
 
 ---
 
@@ -38,7 +41,7 @@
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| [**BBT OS**](https://github.com/A-z-exe/bbt-os) | Installable Kali Linux overlay for bug bounty work: recon, web, AD, wireless, smart card and access tooling behind one launcher. | `Shell` |
+| [**BBT OS**](https://github.com/A-z-exe/bbt-os) | Installable Kali Linux overlay for bug bounty work: one-command automated recon → scan → PoC hints → report (`bbt-autohunt`), plus web, AD, wireless, smart card and access tooling behind one launcher. | `Shell` |
 | [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters, pentesters and security researchers. | `Python` |
 | [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Generates temporary emails instantly with smart verification-code extraction and real-time monitoring. | `Python` |
 | [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | CLI tool that analyzes Android permissions from `AndroidManifest.xml`, detects dangerous permissions and calculates a risk score. | `Python` |
