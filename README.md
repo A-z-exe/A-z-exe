@@ -1,9 +1,6 @@
 <h1 align="center">Amirhossein Zarei (امیرحسین زارعی) — A-z-exe 👋</h1>
-<p align="center">Security researcher · Bug bounty hunter · Android developer · Kotlin / Python / Kali Linux tooling</p>
-<p align="center"><a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> · <a href="https://a-z-exe.github.io/bbt-os/">BBT OS project page</a></p>
-
-<!-- SEO: full name variants and topic keywords for GitHub/search discovery -->
-<p align="center"><sub>Also known as Amir Hossein Zarei, امیرحسین زارعی, amirhosseinzarai, A-z-exe. Topics: bug bounty, penetration testing, Kali Linux, security automation, recon, Kotlin, Python, Android, VPN.</sub></p>
+<p align="center">Android developer · Kotlin &amp; Jetpack Compose · security &amp; network tooling (Python)</p>
+<p align="center">📍 Open to opportunities in Germany · <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> · <a href="https://a-z-exe.github.io/bbt-os/">BBT OS project page</a></p>
 
 ---
 
