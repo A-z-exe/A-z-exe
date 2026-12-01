@@ -34,16 +34,54 @@
 
 ---
 
-## 🧰 Other projects & tools
+## 🔪 Featured project — BBT OS
+
+<p align="center">
+  <a href="https://github.com/A-z-exe/bbt-os/releases/latest"><img src="https://img.shields.io/github/v/release/A-z-exe/bbt-os?label=latest%20release" alt="Latest release"></a>
+  <a href="https://github.com/A-z-exe/bbt-os/actions/workflows/build.yml"><img src="https://github.com/A-z-exe/bbt-os/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+  <img src="https://img.shields.io/badge/platform-Kali_Linux-darkred" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/languages-shell+python-orange" alt="Shell / Python">
+</p>
+
+**BBT OS** (Bug Bounty Toolkit Edition) is an installable overlay that turns a stock Kali Linux system into a scope-gated bug bounty workstation — ready to hunt on the first boot. Not a forked ISO: it patches your existing Kali, keeps `ID=kali` intact, and restores cleanly on demand.
+
+**📥 [Get the installer](https://github.com/A-z-exe/bbt-os)** · **[📖 Full docs](https://github.com/A-z-exe/bbt-os#readme)**
+
+### 🎯 What hunters get
+
+| Phase | Toolchain | Output |
+|-------|-----------|--------|
+| **Recon** | subfinder · httpx · katana · nuclei · amass · dnsx · naabu · gobuster · ffuf | attack-surface map & directory tree |
+| **Probe** | dalfox · sqlmap · commix · nikto · wafw00f · arjun · whatweb | vulnerability triage report (CVSS v3.1) |
+| **Exploit** | bbt-exploit — template-driven safe PoC verification, never destructive by default | evidence under `exploit/evidence/<host>-<template>/` |
+| **Report** | bbt-report.py — merges all stages into `report/findings.md` | publication-ready markdown findings |
+
+### 🛡️ Scope-first philosophy
+
+Every phase in the pipeline gates execution against `scope.txt`. Scan nothing outside authorization — the script exits before running if the target isn't scoped. No exceptions, no silent failures.
+
+### 🐧 Workstation areas
+
+- **Web / recon:** full subdomain enumeration, content discovery, injection probing
+- **Wireless:** PMKID / SAE handshake capture, WPS attacks, hashcat rockyou integration
+- **Android:** adb, apktool, jadx, frida, MobSF — device-resident tooling
+- **Windows / AD:** Impacket, NetExec, Evil-WinRM, Responder, BloodHound.py
+
+### 🧱 Tech stack
+
+`Shell` · `Python` · `GTK` launcher · `nuclei` · `dalfox` · `sqlmap` · `commix` · `httprobe` · `hydra` · `hashcat` · `john` · `wireshark/tshark` · `metasploit`
+
+---
+
+## 🛠 Other tools
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| [**BBT OS**](https://github.com/A-z-exe/bbt-os) | Installable Kali Linux overlay for bug bounty work: automated recon → vulnerability scan → safe PoC verification → report (`bbt-autohunt` + `bbt-exploit`). Plus web, AD, wireless, smart card and access tooling behind one GTK launcher. | `Shell` |
-| [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters, pentesters and security researchers. | `Python` |
-| [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Generates temporary emails instantly with smart verification-code extraction and real-time monitoring. | `Python` |
-| [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | CLI tool that analyzes Android permissions from `AndroidManifest.xml`, detects dangerous permissions and calculates a risk score. | `Python` |
-| [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance and asset-discovery tool for security researchers. | `Python` |
-| [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Educational Bitcoin cryptography tool for learning private-key concepts, blockchain APIs and security fundamentals. | `Python` |
+| [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters & pentesters | `Python` |
+| [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance and asset-discovery with change monitoring | `Python` |
+| [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes AndroidManifest.xml permissions and calculates a risk score | `Python` |
+| [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction | `Python` |
+| [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` |
 
 ---
 
