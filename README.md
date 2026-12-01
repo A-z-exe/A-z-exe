@@ -98,6 +98,7 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 - GitHub: [@A-z-exe](https://github.com/A-z-exe)
 - SchnellVPN: [GitHub releases](https://github.com/A-z-exe/SchnellVPN/releases)
 - Telegram: [@SchnellVPN](https://t.me/SchnellVPN) · [@A_z_exe](https://t.me/A_z_exe)
+- LinkedIn: [AmirHossein Zarei](https://www.linkedin.com/in/amirhossein-zarei-7a401385)
 
 ---
 
