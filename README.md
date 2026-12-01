@@ -1,6 +1,6 @@
 <h1 align="center">Amirhossein Zarei (امیرحسین زارعی) — A-z-exe 👋</h1>
 <p align="center">Android developer · Kotlin &amp; Jetpack Compose · security &amp; network tooling (Python)</p>
-<p align="center">📍 Open to opportunities in Germany · <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> · <a href="https://a-z-exe.github.io/bbt-os/">BBT OS project page</a></p>
+<p align="center">📍 Open to opportunities in Germany · <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a></p>
 
 ---
 
@@ -15,7 +15,7 @@
 
 **SchnellVPN** is an Android VPN client built with **Kotlin**, **Jetpack Compose** and **Xray-core**. It supports VLESS (Reality / WS / gRPC / XHTTP), VMess, Trojan and Shadowsocks, with multiple subscription profiles, QR import, direct config links, split tunneling, per-app auto-connect, hotspot sharing, multi-language UI and in-app updates.
 
-**⬇️ [Download the latest APK](https://github.com/A-z-exe/SchnellVPN/releases/latest)** · **[🌐 Website](https://a-z-exe.github.io/SchnellVPN/)** · **[📦 Source code](https://github.com/A-z-exe/SchnellVPN)**
+**⬇️ [Download the latest APK](https://github.com/A-z-exe/SchnellVPN/releases/latest)** · **[📦 Source code](https://github.com/A-z-exe/SchnellVPN)**
 
 ### ✨ Key features
 
@@ -38,7 +38,7 @@
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| [**BBT OS**](https://github.com/A-z-exe/bbt-os) | Installable Kali Linux overlay for bug bounty work: one-command automated recon → scan → PoC hints → report (`bbt-autohunt`), plus web, AD, wireless, smart card and access tooling behind one launcher. | `Shell` |
+| [**BBT OS**](https://github.com/A-z-exe/bbt-os) | Installable Kali Linux overlay for bug bounty work: automated recon → vulnerability scan → safe PoC verification → report (`bbt-autohunt` + `bbt-exploit`). Plus web, AD, wireless, smart card and access tooling behind one GTK launcher. | `Shell` |
 | [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters, pentesters and security researchers. | `Python` |
 | [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Generates temporary emails instantly with smart verification-code extraction and real-time monitoring. | `Python` |
 | [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | CLI tool that analyzes Android permissions from `AndroidManifest.xml`, detects dangerous permissions and calculates a risk score. | `Python` |
@@ -58,8 +58,8 @@
 
 - Website: [a-z-exe.github.io](https://a-z-exe.github.io/)
 - GitHub: [@A-z-exe](https://github.com/A-z-exe)
-- SchnellVPN: [a-z-exe.github.io/SchnellVPN](https://a-z-exe.github.io/SchnellVPN/)
-- Telegram: [@SchnellVPN](https://t.me/SchnellVPN)
+- SchnellVPN: [GitHub releases](https://github.com/A-z-exe/SchnellVPN/releases)
+- Telegram: [@SchnellVPN](https://t.me/SchnellVPN) · [@A_z_exe](https://t.me/A_z_exe) · [@A_z_exe](https://t.me/A_z_exe)
 
 ---
 
