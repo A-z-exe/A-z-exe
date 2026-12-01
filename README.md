@@ -59,7 +59,7 @@
 - Website: [a-z-exe.github.io](https://a-z-exe.github.io/)
 - GitHub: [@A-z-exe](https://github.com/A-z-exe)
 - SchnellVPN: [GitHub releases](https://github.com/A-z-exe/SchnellVPN/releases)
-- Telegram: [@SchnellVPN](https://t.me/SchnellVPN) · [@A_z_exe](https://t.me/A_z_exe) · [@A_z_exe](https://t.me/A_z_exe)
+- Telegram: [@SchnellVPN](https://t.me/SchnellVPN) · [@A_z_exe](https://t.me/A_z_exe)
 
 ---
 
