@@ -45,7 +45,7 @@
 
 **BBT OS** (Bug Bounty Toolkit Edition) is an installable overlay that turns a stock Kali Linux system into a scope-gated bug bounty workstation — ready to hunt on the first boot. Not a forked ISO: it patches your existing Kali, keeps `ID=kali` intact, and restores cleanly on demand.
 
-**📥 [Get the installer](https://github.com/A-z-exe/bbt-os)** · **[📖 Full docs](https://github.com/A-z-exe/bbt-os#readme)**
+**📥 [Get the installer](https://github.com/A-z-exe/bbt-os)** · **[📖 Full docs](https://github.com/A-z-exe/bbt-os#readme)** · **📱 [Android (Termux) install](https://github.com/A-z-exe/bbt-os#install-on-android-termux)**
 
 ### 🎯 What hunters get
 
@@ -75,13 +75,13 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 
 ## 🛠 Other tools
 
-| Project | What it does | Stack |
-|---------|--------------|-------|
-| [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters & pentesters | `Python` |
-| [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance and asset-discovery with change monitoring | `Python` |
-| [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes AndroidManifest.xml permissions and calculates a risk score | `Python` |
-| [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction | `Python` |
-| [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` |
+| Project | What it does | Stack | Version |
+|---------|--------------|-------|---------|
+| [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters & pentesters | `Python` | ![v2.5.2](https://img.shields.io/badge/v2.5.2-orange) |
+| [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance and asset-discovery with change monitoring | `Python` | ![v0.2.1](https://img.shields.io/badge/v0.2.1-orange) |
+| [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes AndroidManifest.xml permissions and calculates a risk score | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
+| [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
+| [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
 
 ---
 
