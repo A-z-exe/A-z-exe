@@ -15,7 +15,7 @@
 
 **SchnellVPN** is an Android VPN client built with **Kotlin**, **Jetpack Compose** and **Xray-core**. It supports VLESS (Reality / WS / gRPC / XHTTP), VMess, Trojan and Shadowsocks, with multiple subscription profiles, QR import, direct config links, split tunneling, per-app auto-connect, hotspot sharing, multi-language UI and in-app updates.
 
-**⬇️ [Download the latest APK](https://github.com/A-z-exe/SchnellVPN/releases/latest)** · **[📦 Source code](https://github.com/A-z-exe/SchnellVPN)**
+**⭐ 4 Stars · 1 Fork** · **[⬇️ Download the latest APK](https://github.com/A-z-exe/SchnellVPN/releases/latest)** · **[📦 Source code](https://github.com/A-z-exe/SchnellVPN)**
 
 ### ✨ Key features
 
@@ -25,7 +25,7 @@
 4. **QR import, direct links & sharing:** add configs by QR or link, share profiles via QR
 5. **Split tunneling & per-app auto-connect:** choose apps that bypass the VPN or auto-connect it
 6. **Automation:** auto-connect on boot and disconnect on screen lock
-7. **Real tunnel checks & accurate ping:** data-flow probe every 20s, no fake “connected”, ping always outside the VPN
+7. **Real tunnel checks & accurate ping:** data-flow probe every 20s, no fake "connected", ping always outside the VPN
 8. **Hotspot sharing & in-app updates:** local proxy for hotspot clients and one-tap updates from GitHub
 
 ### 🧱 Tech stack
@@ -77,8 +77,8 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 
 | Project | What it does | Stack | Version |
 |---------|--------------|-------|---------|
-| [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters & pentesters | `Python` | ![v2.5.2](https://img.shields.io/badge/v2.5.2-orange) |
-| [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance and asset-discovery with change monitoring | `Python` | ![v0.2.1](https://img.shields.io/badge/v0.2.1-orange) |
+| [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters & pentesters | `Python` | ![v2.6.0](https://img.shields.io/badge/v2.6.0-orange) |
+| [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance and asset-discovery with change monitoring | `Python` | ![v0.3.0](https://img.shields.io/badge/v0.3.0-orange) |
 | [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes AndroidManifest.xml permissions and calculates a risk score | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
 | [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
 | [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
@@ -92,11 +92,20 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 - Security reconnaissance, OSINT and automation scripts
 - Clean UI, automation and privacy-focused features
 
+## 📊 GitHub Activity
+
+| Metric | Value |
+|--------|-------|
+| ⭐ Total Stars | 7 across all repos |
+| 🍴 Total Forks | 1 |
+| 📦 Public Repos | 9 |
+| 🐙 Profile | [@A-z-exe](https://github.com/A-z-exe) |
+
 ## 📫 Connect
 
 - Website: [a-z-exe.github.io](https://a-z-exe.github.io/)
 - GitHub: [@A-z-exe](https://github.com/A-z-exe)
-- SchnellVPN: [GitHub releases](https://github.com/A-z-exe/SchnellVPN/releases)
+- SchnellVPN Releases: [Download APK](https://github.com/A-z-exe/SchnellVPN/releases)
 - Telegram: [@SchnellVPN](https://t.me/SchnellVPN) · [@A_z_exe](https://t.me/A_z_exe)
 - LinkedIn: [AmirHossein Zarei](https://www.linkedin.com/in/amirhossein-zarei-7a401385)
 
