@@ -3,11 +3,7 @@
 <p align="center">📍 Open to opportunities in Germany · <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a></p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=A-z-exe&show_icons=true&theme=tokyonight&count_private=true&hide=contribs&custom_title=A-z-exe%20·%20GitHub" alt="GitHub stats">
   <img src="https://streak-stats.demolab.com/?user=A-z-exe&theme=tokyonight&hide_border=true" alt="Streak">
-</p>
-<p align="center">
-  <img src="https://github-readme-trophies.vercel.app/?user=A-z-exe&theme=tokyonight" alt="Trophies">
 </p>
 
 ---
