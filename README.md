@@ -111,6 +111,16 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 
 ---
 
+## 💛 Support My Work
+
+If you find my open source work helpful, consider supporting me!
+
+<p align="center">
+  <a href="https://github.com/sponsors/A-z-exe">
+    <img src="https://img.shields.io/badge/Sponsor-A-z-exe-ff69b4?logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" height="34">
+  </a>
+</p>
+
 <p align="center">
   <sub>⭐ If any of these projects help you, consider starring them — it helps others find them.</sub>
 </p>
