@@ -86,6 +86,7 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 | [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes AndroidManifest.xml permissions and calculates a risk score | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
 | [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
 | [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
+| [**Unhide Tool**](https://github.com/A-z-exe/UnhideTool) | Reveals hidden files and folders on Windows USB drives without deleting anything; RTL Persian, English and German UI | `C#` / `WinForms` | ![v2.0.0](https://img.shields.io/badge/v2.0.0-orange) |
 
 ---
 
