@@ -42,7 +42,8 @@
 
 <p align="center">
   <a href="https://github.com/A-z-exe/bbt-os/releases/latest"><img src="https://img.shields.io/github/v/release/A-z-exe/bbt-os?label=latest%20release" alt="Latest release"></a>
-  <a href="https://github.com/A-z-exe/bbt-os/actions/workflows/build.yml"><img src="https://github.com/A-z-exe/bbt-os/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+  <img src="https://img.shields.io/github/actions/workflow/status/A-z-exe/bbt-os/dynamic/pages/pages-build-deployment?label=docs" alt="Docs build">
+  <img src="https://img.shields.io/github/v/release/A-z-exe/bbt-os?label=version" alt="Version">
   <img src="https://img.shields.io/badge/platform-Kali_Linux-darkred" alt="Kali Linux">
   <img src="https://img.shields.io/badge/languages-shell+python-orange" alt="Shell / Python">
 </p>
@@ -83,9 +84,9 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 |---------|--------------|-------|---------|
 | [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit for bug bounty hunters & pentesters | `Python` | ![v2.6.0](https://img.shields.io/badge/v2.6.0-orange) |
 | [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance and asset-discovery with change monitoring | `Python` | ![v0.3.0](https://img.shields.io/badge/v0.3.0-orange) |
-| [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes AndroidManifest.xml permissions and calculates a risk score | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
-| [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
-| [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
+| [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes AndroidManifest.xml permissions and calculates a risk score | `Python` | ![v1.0.0](https://img.shields.io/github/v/release/A-z-exe/AndroidPermissionChecker?label=v1.0.0) |
+| [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction | `Python` | ![v1.0.0](https://img.shields.io/github/v/release/A-z-exe/temp-mail-generator?label=v1.0.0) |
+| [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` | ![v1.0.0](https://img.shields.io/github/v/release/A-z-exe/bitcoin-key-educational-tool?label=v1.0.0) |
 | [**Unhide Tool**](https://github.com/A-z-exe/UnhideTool) | Reveals hidden files and folders on Windows USB drives without deleting anything; RTL Persian, English and German UI | `C#` / `WinForms` | ![v2.0.0](https://img.shields.io/badge/v2.0.0-orange) |
 
 ---
@@ -101,9 +102,9 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 
 | Metric | Value |
 |--------|-------|
-| ⭐ Total Stars | 7 across all repos |
+| ⭐ Total Stars | 8 across all repos |
 | 🍴 Total Forks | 1 |
-| 📦 Public Repos | 9 |
+| 📦 Public Repos | 11 |
 | 🐙 Profile | [@A-z-exe](https://github.com/A-z-exe) |
 
 ## 📫 Connect
