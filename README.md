@@ -1,6 +1,7 @@
 <h1 align="center">Amirhossein Zarei (امیرحسین زارعی) — A-z-exe 🛡️</h1>
 <p align="center">🐍 Python security tooling • 🤖 Android (Kotlin &amp; Jetpack Compose) • 🔐 VPN / OSINT / card tech</p>
-<p align="center">🇩🇪 Open to opportunities in Germany • <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a></p>
+<p align="center">🇩🇪 <strong>Open to work in Germany</strong> — remote OK, visa sponsorship welcome</p>
+<p align="center">👋 I'm Amirhossein Zarei — I build security &amp; privacy tooling (Python automation, Kotlin for Android/mobile). Hiring for security tooling, Android, or network/privacy products? Let's talk: <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> • <a href="https://www.linkedin.com/in/amirhossein-zarei-7a401385">LinkedIn</a></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=A-z-exe&theme=tokyonight&hide_border=true" alt="Streak">
@@ -19,9 +20,9 @@
   <img src="https://img.shields.io/github/forks/A-z-exe/SchnellVPN?label=forks" alt="Forks">
 </p>
 
-**SchnellVPN** is an Android VPN client built with **Kotlin**, **Jetpack Compose** and **Xray-core**. It supports VLESS (Reality / WS / gRPC / XHTTP), VMess, Trojan and Shadowsocks, with multiple subscription profiles, QR import, direct config links, split tunneling, per-app auto-connect, hotspot sharing, multi-language UI and in-app updates.
+**SchnellVPN** is a **triple-platform VPN client** (Android · Windows · Linux) sharing one Xray-core engine — VLESS (Reality / WS / gRPC / XHTTP), VMess, Trojan &amp; Shadowsocks, **real data-flow probing** (no fake "connected"), smart server selection, automatic failover by the "Mr. Network" assistant, multiple profiles, QR import, split tunneling / system proxy, hotspot sharing (Android), **Persian / English / German** UI and in-app updates.
 
-**[⬇️ Download the latest APK](https://github.com/A-z-exe/SchnellVPN/releases/latest)** • **[💻 Source code](https://github.com/A-z-exe/SchnellVPN)** • **[📄 Docs](https://a-z-exe.github.io/SchnellVPN/)**
+**[⬇️ Download the latest release](https://github.com/A-z-exe/SchnellVPN/releases/latest)** • **[💻 Source code](https://github.com/A-z-exe/SchnellVPN)** • **[📄 Docs](https://a-z-exe.github.io/SchnellVPN/)**
 
 ### ⚙️ Key features
 
@@ -124,6 +125,12 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 - Android apps with Kotlin & Jetpack Compose
 - Automation, clean UI and privacy-focused features (فارسی / EN / DE)
 
+## 💼 Open to work
+
+> **Currently looking for opportunities in Germany** — remote OK, visa sponsorship welcome. Strongest areas: **security / privacy tooling**, **Android (Kotlin & Jetpack Compose)**, **Python automation**, **backend utilities**.
+>
+> The projects above are live demonstrations of that work — shipped apps with releases, CI builds, and docs. Reach me via [my website](https://a-z-exe.github.io/), [LinkedIn](https://www.linkedin.com/in/amirhossein-zarei-7a401385), or a GitHub issue on any repo.
+
 ## 📊 GitHub Activity
 
 <p align="center">
@@ -135,7 +142,7 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 
 - Website: [a-z-exe.github.io](https://a-z-exe.github.io/)
 - GitHub: [@A-z-exe](https://github.com/A-z-exe)
-- SchnellVPN Releases: [Download APK](https://github.com/A-z-exe/SchnellVPN/releases)
+- SchnellVPN Releases: [Download for Android / Windows / Linux](https://github.com/A-z-exe/SchnellVPN/releases)
 - Telegram: [@SchnellVPN](https://t.me/SchnellVPN) • [@A_z_exe](https://t.me/A_z_exe)
 - LinkedIn: [AmirHossein Zarei](https://www.linkedin.com/in/amirhossein-zarei-7a401385)
 
