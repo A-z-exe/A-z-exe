@@ -1,7 +1,7 @@
 <h1 align="center">Amirhossein Zarei (امیرحسین زارعی) — A-z-exe 🛡️</h1>
 <p align="center">🐍 Python security tooling • 🤖 Android (Kotlin &amp; Jetpack Compose) • 🔐 VPN / OSINT / card tech</p>
 <p align="center">🇩🇪 <strong>Open to work in Germany</strong> — remote OK, visa sponsorship welcome</p>
-<p align="center">👋 I'm Amirhossein Zarei — I build security &amp; privacy tooling (Python automation, Kotlin for Android/mobile). Hiring for security tooling, Android, or network/privacy products? Let's talk: <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> • <a href="https://www.linkedin.com/in/amirhossein-zarei-7a401385">LinkedIn</a></p>
+<p align="center">👋 I'm Amirhossein Zarei — I build security &amp; privacy tooling (Python automation, Kotlin for Android/mobile). Hiring for security tooling, Android, or network/privacy products? Let's talk: <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> • </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=A-z-exe&theme=tokyonight&hide_border=true" alt="Streak">
