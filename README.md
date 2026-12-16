@@ -1,7 +1,7 @@
 <h1 align="center">Amirhossein Zarei (امیرحسین زارعی) — A-z-exe 🛡️</h1>
 <p align="center">🐍 Python security tooling • 🤖 Android (Kotlin &amp; Jetpack Compose) • 🔐 VPN / OSINT / card tech</p>
 <p align="center">🇩🇪 <strong>Open to work in Germany</strong> — remote OK, visa sponsorship welcome</p>
-<p align="center">👋 I'm Amirhossein Zarei — I build security &amp; privacy tooling (Python automation, Kotlin for Android/mobile). Hiring for security tooling, Android, or network/privacy products? Let's talk: <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> • </p>
+<p align="center">👋 I'm Amirhossein Zarei — I build security &amp; privacy tooling (Python automation, Kotlin for Android/mobile). Hiring for security tooling, Android, or network/privacy products? Let's talk: <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> • ✉️ <a href="mailto:Amirhosseinzarei.org@gmail.com">Email</a> • ✈️ <a href="https://t.me/A_Z_exe">Telegram @A_Z_exe</a></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=A-z-exe&theme=tokyonight&hide_border=true" alt="Streak">
@@ -22,7 +22,7 @@
 
 **SchnellVPN** is a **triple-platform VPN client** (Android · Windows · Linux) sharing one Xray-core engine — VLESS (Reality / WS / gRPC / XHTTP), VMess, Trojan &amp; Shadowsocks, **real data-flow probing** (no fake "connected"), smart server selection, automatic failover by the "Mr. Network" assistant, multiple profiles, QR import, split tunneling / system proxy, hotspot sharing (Android), **Persian / English / German** UI and in-app updates.
 
-**[⬇️ Download the latest release](https://github.com/A-z-exe/SchnellVPN/releases/latest)** • **[💻 Source code](https://github.com/A-z-exe/SchnellVPN)** • **[📄 Docs](https://a-z-exe.github.io/SchnellVPN/)**
+**[⬇️ Download the latest release](https://github.com/A-z-exe/SchnellVPN/releases/latest)** • **[💻 Source code](https://github.com/A-z-exe/SchnellVPN)** • **[📄 Docs](https://a-z-exe.github.io/SchnellVPN/)** • **[🇩🇪 Für Auftraggeber in Deutschland](https://a-z-exe.github.io/SchnellVPN/de/)**
 
 ### ⚙️ Key features
 
@@ -106,16 +106,42 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 
 ---
 
-## 🧪 Other tools
+## 📦 All repositories — categorized (most important first)
 
-| Project | What it does | Stack | Version |
-|---------|--------------|-------|---------|
-| [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit: parallel recon, endpoint discovery, SSRF & rate-limit testing | `Python` | ![v2.6.0](https://img.shields.io/badge/v2.6.0-orange) |
-| [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance and asset discovery with CT logs, ASN lookup and real-time monitoring | `Python` | ![v0.3.0](https://img.shields.io/badge/v0.3.0-orange) |
-| [**Unhide Tool**](https://github.com/A-z-exe/UnhideTool) | Reveals hidden files and folders on Windows USB drives without deleting anything; RTL فارسی / English / Deutsch UI | `C#` / `WinForms` | ![v2.0.0](https://img.shields.io/badge/v2.0.0-orange) |
-| [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes AndroidManifest.xml permissions and calculates a risk score | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
-| [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
-| [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
+All 13 repositories under [@A-z-exe](https://github.com/A-z-exe). 🔒 marks private projects (source or demo on request).
+
+### 🔐 VPN, Security &amp; Networking
+
+| # | Project | What it does | Stack | Version / Status |
+|---|---------|--------------|-------|------------------|
+| 1 | [**SchnellVPN**](https://github.com/A-z-exe/SchnellVPN) | Triple-platform Xray-core VPN client (Android · Windows · Linux) with real data-flow checks, smart selection, failover and in-app updates — details above | `Kotlin` `Python` | ![v1.7.20](https://img.shields.io/badge/v1.7.20-blue) |
+| 2 | **itsentry — Sentinel** 🔒 | Integrated enterprise security platform: EDR + SIEM + Honeypot for small/medium networks — Python agents, FastAPI/PostgreSQL/Redis backend, React dashboard (RTL), Telegram alert engine | `Python` `FastAPI` `React` | 🔒 private · MVP |
+| 3 | [**BBT OS**](https://github.com/A-z-exe/bbt-os) | Installable Kali Linux overlay turning a stock system into a scope-gated bug bounty workstation — details above | `Shell` `Python` | — |
+| 4 | [**SmartCardToolkit**](https://github.com/A-z-exe/SmartCardToolkit) | PC/SC smart-card inspector/simulator, 1000+ card-model library and spec-sheet generator — details above | `Python` | — |
+| 5 | [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Automated security-assessment toolkit: parallel recon, endpoint discovery, SSRF & rate-limit testing — zero dependencies | `Python` | ![v2.6.0](https://img.shields.io/badge/v2.6.0-orange) |
+| 6 | [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance and asset discovery with CT logs, ASN lookup and real-time monitoring | `Python` | ![v0.3.0](https://img.shields.io/badge/v0.3.0-orange) |
+| 7 | [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes AndroidManifest.xml permissions and calculates a risk score | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
+
+### 🖥️ Desktop &amp; Privacy Utilities
+
+| # | Project | What it does | Stack | Version |
+|---|---------|--------------|-------|---------|
+| 8 | [**UnhideTool**](https://github.com/A-z-exe/UnhideTool) | Reveals hidden files and folders on Windows USB drives without deleting anything; RTL فارسی / English / Deutsch UI, no admin needed | `C#` / `WinForms` | ![v2.0.0](https://img.shields.io/badge/v2.0.0-orange) |
+| 9 | [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction and real-time monitoring | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
+| 10 | [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
+
+### 📱 Mobile Apps (Android / Kotlin)
+
+| # | Project | What it does | Stack | Status |
+|---|---------|--------------|-------|--------|
+| 11 | **fuseboxguide** 🔒 | Offline Persian RTL Android app for heavy-vehicle fuse &amp; relay boxes: graphical diagrams, vehicle picker, amp search, modular JSON data | `Kotlin` | 🔒 private |
+
+### 🌐 Web &amp; Profile
+
+| # | Project | What it does | Stack | Link |
+|---|---------|--------------|-------|------|
+| 12 | [**a-z-exe.github.io**](https://github.com/A-z-exe/a-z-exe.github.io) | Personal site and digital business card (English / Persian), static HTML, no trackers | `HTML` | [Live](https://a-z-exe.github.io/) |
+| 13 | [**A-z-exe**](https://github.com/A-z-exe/A-z-exe) | This GitHub profile README | `Markdown` | — |
 
 ---
 
@@ -129,7 +155,7 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 
 > **Currently looking for opportunities in Germany** — remote OK, visa sponsorship welcome. Strongest areas: **security / privacy tooling**, **Android (Kotlin & Jetpack Compose)**, **Python automation**, **backend utilities**.
 >
-> The projects above are live demonstrations of that work — shipped apps with releases, CI builds, and docs. Reach me via [my website](https://a-z-exe.github.io/), [LinkedIn](https://www.linkedin.com/in/amirhossein-zarei-7a401385), or a GitHub issue on any repo.
+> The projects above are live demonstrations of that work — shipped apps with releases, CI builds, and docs. Reach me via [my website](https://a-z-exe.github.io/), [Telegram @A_Z_exe](https://t.me/A_Z_exe), [email](mailto:Amirhosseinzarei.org@gmail.com), [LinkedIn](https://www.linkedin.com/in/amirhossein-zarei-7a401385), or a GitHub issue on any repo.
 
 ## 📊 GitHub Activity
 
@@ -143,7 +169,8 @@ Every phase in the pipeline gates execution against `scope.txt`. Scan nothing ou
 - Website: [a-z-exe.github.io](https://a-z-exe.github.io/)
 - GitHub: [@A-z-exe](https://github.com/A-z-exe)
 - SchnellVPN Releases: [Download for Android / Windows / Linux](https://github.com/A-z-exe/SchnellVPN/releases)
-- Telegram: [@SchnellVPN](https://t.me/SchnellVPN) • [@A_z_exe](https://t.me/A_z_exe)
+- Telegram: [@A_Z_exe](https://t.me/A_Z_exe) (direct) • [@SchnellVPN](https://t.me/SchnellVPN) (channel)
+- Email: [Amirhosseinzarei.org@gmail.com](mailto:Amirhosseinzarei.org@gmail.com)
 - LinkedIn: [AmirHossein Zarei](https://www.linkedin.com/in/amirhossein-zarei-7a401385)
 
 ---
