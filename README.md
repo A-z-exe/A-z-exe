@@ -9,6 +9,20 @@
 
 ---
 
+## 💼 Experience &amp; Résumé
+
+**Head of Programming** — [ART OF TODAY / شرکت هنر امروز](https://artoftoday.top/), Darab, Fars, Iran · since Dec 2026
+Leading the programming unit: software products, IT infrastructure, and network &amp; cybersecurity for the studio and its clients. Public profile: [artoftoday.top/bio.php?u=a-z-exe](https://artoftoday.top/bio.php?u=a-z-exe)
+
+**Studio projects — [DARAB.TOP](https://darab.top/)** (precious-metals technology)
+[SA Silver](https://sasilver.ir) · a gold-trading accounting system · a live gold &amp; currency price board
+
+**Background:** 7+ years in IT, networking, Linux, Active Directory, cybersecurity, bug bounty and reverse engineering.
+
+🇩🇪 [Full CV and portfolio in German](https://a-z-exe.github.io/de/) · 🇬🇧 [English](https://a-z-exe.github.io/) · 🇮🇷 [فارسی](https://a-z-exe.github.io/fa/)
+
+---
+
 ## ⚡ Featured project — SchnellVPN
 
 <p align="center">
@@ -140,7 +154,7 @@ All 13 repositories under [@A-z-exe](https://github.com/A-z-exe). 🔒 marks pri
 
 | # | Project | What it does | Stack | Link |
 |---|---------|--------------|-------|------|
-| 12 | [**a-z-exe.github.io**](https://github.com/A-z-exe/a-z-exe.github.io) | Personal site and digital business card (English / Persian), static HTML, no trackers | `HTML` | [Live](https://a-z-exe.github.io/) |
+| 12 | [**a-z-exe.github.io**](https://github.com/A-z-exe/a-z-exe.github.io) | Personal site and digital business card (English / Persian / German), static HTML, no trackers | `HTML` | [Live](https://a-z-exe.github.io/) |
 | 13 | [**A-z-exe**](https://github.com/A-z-exe/A-z-exe) | This GitHub profile README | `Markdown` | — |
 
 ---
@@ -166,7 +180,7 @@ All 13 repositories under [@A-z-exe](https://github.com/A-z-exe). 🔒 marks pri
 
 ## 🔗 Connect
 
-- Website: [a-z-exe.github.io](https://a-z-exe.github.io/)
+- Website: [a-z-exe.github.io](https://a-z-exe.github.io/) · [Deutsch](https://a-z-exe.github.io/de/) · [فارسی](https://a-z-exe.github.io/fa/)
 - GitHub: [@A-z-exe](https://github.com/A-z-exe)
 - SchnellVPN Releases: [Download for Android / Windows / Linux](https://github.com/A-z-exe/SchnellVPN/releases)
 - Telegram: [@A_Z_exe](https://t.me/A_Z_exe) (direct) • [@SchnellVPN](https://t.me/SchnellVPN) (channel)
