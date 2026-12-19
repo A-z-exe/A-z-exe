@@ -185,8 +185,7 @@ All 13 repositories under [@A-z-exe](https://github.com/A-z-exe). 🔒 marks pri
 - SchnellVPN Releases: [Download for Android / Windows / Linux](https://github.com/A-z-exe/SchnellVPN/releases)
 - Telegram: [@A_Z_exe](https://t.me/A_Z_exe) (direct) • [@SchnellVPN](https://t.me/SchnellVPN) (channel)
 - Email: [Amirhosseinzarei.org@gmail.com](mailto:Amirhosseinzarei.org@gmail.com)
-- LinkedIn: [AmirHossein Zarei](https://www.linkedin.com/in/amirhossein-zarei-7a401385)
-
+- LinkedIn: [AmirHossein Zarei]
 ---
 
 ## ⭐ Support My Work
