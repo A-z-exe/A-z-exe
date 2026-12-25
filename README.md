@@ -36,34 +36,29 @@
 ## About Me
 
 ```python
-class AmirhosseinZarei:
-    def __init__(self):
-        self.handle = "A-z-exe"
-        self.name_fa = "امیرحسین زارعی"
-        self.role = "Head of Programming @ ART OF TODAY"
-        self.location = "Iran"
-        self.experience = "7+ years in IT, networking, Linux & cybersecurity"
-        self.availability = "Open to work in Germany (remote OK, visa sponsorship welcome)"
-        self.languages = ["فارسی (native)", "English (fluent)", "Deutsch (basic / technical)"]
-
-    @property
-    def skills(self):
-        return {
-            "languages": ["Python", "Kotlin", "C#", "Shell", "HTML/CSS/JS", "SQL"],
-            "android": ["Jetpack Compose", "Material 3", "VPNService", "Xray-core", "Split tunneling"],
-            "security": ["Bug Bounty", "Penetration Testing", "OSINT", "Android Security", "PC/SC Smart Card", "Reverse Engineering"],
-            "networking": ["Xray-core", "VLESS Reality", "VMess", "Trojan", "Shadowsocks", "Linux", "Active Directory"],
-            "devops": ["GitHub Actions", "PyInstaller", "NSIS", "MSIX", "Gradle", "CI/CD"],
-        }
-
-    @property
-    def featured_projects(self):
-        return {
-            "SchnellVPN": "Xray-core VPN client · Android · Windows · Linux",
-            "BBT OS": "Scope-gated Kali Linux bug-bounty workstation",
-            "SmartCardToolkit": "PC/SC smart-card inspector, simulator & spec generator",
-            "BugBountyToolkit": "Zero-dependency recon & security assessment toolkit",
-        }
+profile = {
+    "handle": "A-z-exe",
+    "name": "Amirhossein Zarei",
+    "name_fa": "امیرحسین زارعی",
+    "role": "Head of Programming @ ART OF TODAY",
+    "location": "Iran",
+    "experience": "7+ years in IT, networking, Linux & cybersecurity",
+    "availability": "Open to work in Germany (remote OK, visa sponsorship welcome)",
+    "languages": ["فارسی (native)", "English (fluent)", "Deutsch (basic / technical)"],
+    "skills": {
+        "languages": ["Python", "Kotlin", "C#", "Shell", "HTML/CSS/JS", "SQL"],
+        "android": ["Jetpack Compose", "Material 3", "VPNService", "Xray-core"],
+        "security": ["Bug Bounty", "Penetration Testing", "OSINT", "PC/SC Smart Card"],
+        "networking": ["Xray-core", "VLESS Reality", "VMess", "Trojan", "Shadowsocks"],
+        "devops": ["GitHub Actions", "PyInstaller", "NSIS", "MSIX", "Gradle", "CI/CD"],
+    },
+    "featured_projects": {
+        "SchnellVPN": "Xray-core VPN client · Android · Windows · Linux",
+        "BBT OS": "Scope-gated Kali Linux bug-bounty workstation",
+        "SmartCardToolkit": "PC/SC smart-card inspector, simulator & spec generator",
+        "BugBountyToolkit": "Zero-dependency recon & security assessment toolkit",
+    },
+}
 ```
 
 > I build **real, shipped products** — not just prototypes: open-source apps with releases, CI/CD, automated tests, documentation and trilingual UI (**فارسی · English · Deutsch**).
