@@ -3,7 +3,7 @@
 <!-- HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=AmirHossein%20Zarei&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Head%20of%20Programming%20%40%20ART%20OF%20TODAY%20%7C%20Python%20%26%20Kotlin%20Developer%20%7C%20Security%20Tooling%20%26%20VPN&descAlignY=54&descSize=17" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Python+%26+Android+Developer;Security+Tooling+%26+Bug+Bounty;Creator+of+SchnellVPN+and+BBT+OS;Head+of+Programming+%40+ART+OF+TODAY;Open+to+work+in+Germany+%E2%80%94+remote+OK)](https://github.com/A-z-exe)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Python+%26+Android+Developer;Security+Tooling+%26+Bug+Bounty;Creator+of+SchnellVPN+and+BBT+OS;Head+of+Programming+%40+ART+OF+TODAY;Open+to+work+in+Germany+%E2%80%94+remote+OK)](https://github.com/A-z-exe)
 
 <br/>
 
@@ -177,7 +177,7 @@ profile = {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=A-z-exe&theme=tokyonight&hide_border=true&background=0D1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub streak" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=A-z-exe&theme=tokyonight&hide_border=true&background=0D1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub streak" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A-z-exe&theme=tokyonight" alt="GitHub stats" />
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A-z-exe&theme=github_dark" alt="Profile details" />
