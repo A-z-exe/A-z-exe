@@ -144,11 +144,7 @@ All 13 repositories under [@A-z-exe](https://github.com/A-z-exe). 🔒 marks pri
 | 9 | [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email with smart verification-code extraction and real-time monitoring | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
 | 10 | [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Learn private-key concepts, blockchain APIs, and crypto fundamentals | `Python` | ![v1.0.0](https://img.shields.io/badge/v1.0.0-orange) |
 
-### 📱 Mobile Apps (Android / Kotlin)
 
-| # | Project | What it does | Stack | Status |
-|---|---------|--------------|-------|--------|
-| 11 | **fuseboxguide** 🔒 | Offline Persian RTL Android app for heavy-vehicle fuse &amp; relay boxes: graphical diagrams, vehicle picker, amp search, modular JSON data | `Kotlin` | 🔒 private |
 
 ### 🌐 Web &amp; Profile
 
@@ -169,7 +165,7 @@ All 13 repositories under [@A-z-exe](https://github.com/A-z-exe). 🔒 marks pri
 
 > **Currently looking for opportunities in Germany** — remote OK, visa sponsorship welcome. Strongest areas: **security / privacy tooling**, **Android (Kotlin & Jetpack Compose)**, **Python automation**, **backend utilities**.
 >
-> The projects above are live demonstrations of that work — shipped apps with releases, CI builds, and docs. Reach me via [my website](https://a-z-exe.github.io/), [Telegram @A_Z_exe](https://t.me/A_Z_exe), [email](mailto:Amirhosseinzarei.org@gmail.com), [LinkedIn](https://www.linkedin.com/in/amirhossein-zarei-7a401385), or a GitHub issue on any repo.
+> The projects above are live demonstrations of that work — shipped apps with releases, CI builds, and docs. Reach me via [my website](https://a-z-exe.github.io/), [Telegram @A_Z_exe](https://t.me/A_Z_exe), [email](mailto:Amirhosseinzarei.org@gmail.com),  or a GitHub issue on any repo.
 
 ## 📊 GitHub Activity
 
