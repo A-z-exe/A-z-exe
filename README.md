@@ -1,4 +1,4 @@
-<h1 align="center">Amirhossein Zarei (امیرحسین زارعی) — A-z-exe 🛡️</h1>
+<h1 align="center">Amirhossein Zarei (امیرحسین زارعی) —   A-z-exe 🛡️</h1>
 <p align="center">🐍 Python security tooling • 🤖 Android (Kotlin &amp; Jetpack Compose) • 🔐 VPN / OSINT / card tech</p>
 <p align="center">🇩🇪 <strong>Open to work in Germany</strong> — remote OK, visa sponsorship welcome</p>
 <p align="center">👋 I'm Amirhossein Zarei — I build security &amp; privacy tooling (Python automation, Kotlin for Android/mobile). Hiring for security tooling, Android, or network/privacy products? Let's talk: <a href="https://a-z-exe.github.io/">a-z-exe.github.io</a> • ✉️ <a href="mailto:Amirhosseinzarei.org@gmail.com">Email</a> • ✈️ <a href="https://t.me/A_Z_exe">Telegram @A_Z_exe</a></p>
