@@ -1,182 +1,281 @@
-<h1 align="center">Amirhossein Zarei <span>· A-z-exe</span> 🛡️</h1>
-<h3 align="center">Python &amp; Android Developer · Security Tooling · VPN / OSINT · Head of Programming</h3>
-<p align="center"><strong>امیرحسین زارعی</strong> — سازندهٔ ابزارهای امنیت، حریم خصوصی و شبکه</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://a-z-exe.github.io/de/"><img src="https://img.shields.io/badge/🇩🇪_Offen_für_Arbeit_in_Deutschland-Remote_%26_Visumsponsoring-0f7a4d?style=for-the-badge" alt="Open to work in Germany — remote OK, visa sponsorship welcome"></a>
-</p>
+<!-- HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=AmirHossein%20Zarei&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Head%20of%20Programming%20%40%20ART%20OF%20TODAY%20%7C%20Python%20%26%20Kotlin%20Developer%20%7C%20Security%20Tooling%20%26%20VPN&descAlignY=54&descSize=17" width="100%"/>
 
-<p align="center">
-  <a href="https://a-z-exe.github.io/de/"><img src="https://img.shields.io/badge/Portfolio-Deutschland-0f7a4d?style=flat-square" alt="German portfolio"></a>
-  <a href="https://a-z-exe.github.io/"><img src="https://img.shields.io/badge/Portfolio-English-2563eb?style=flat-square" alt="English portfolio"></a>
-  <a href="https://a-z-exe.github.io/fa/"><img src="https://img.shields.io/badge/پورتفولیو-فارسی-f59e0b?style=flat-square" alt="Persian portfolio"></a>
-  <a href="mailto:Amirhosseinzarei.org@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://t.me/A_Z_exe"><img src="https://img.shields.io/badge/Telegram-@A_Z_exe-26a5e4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-</p>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Python+%26+Android+Developer;Security+Tooling+%26+Bug+Bounty;Creator+of+SchnellVPN+and+BBT+OS;Head+of+Programming+%40+ART+OF+TODAY;Open+to+work+in+Germany+%E2%80%94+remote+OK)](https://github.com/A-z-exe)
+
+<br/>
+
+<!-- SOCIAL BADGES -->
+<a href="https://github.com/A-z-exe?tab=followers">
+  <img src="https://img.shields.io/github/followers/A-z-exe?label=Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27&color=58a6ff" alt="followers" />
+</a>
+<img src="https://img.shields.io/github/stars/A-z-exe?label=Total%20Stars&style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27&color=58a6ff" alt="stars" />
+<img src="https://komarev.com/ghpvc/?username=A-z-exe&style=for-the-badge&color=blueviolet&labelColor=1a1b27" alt="profile views" />
+
+<br/><br/>
+
+<a href="https://a-z-exe.github.io/de/"><img src="https://img.shields.io/badge/🇩🇪_Portfolio_Deutsch-0f7a4d?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://a-z-exe.github.io/"><img src="https://img.shields.io/badge/Portfolio_English-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://a-z-exe.github.io/fa/"><img src="https://img.shields.io/badge/پورتفولیو_فارسی-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/amirhossein-zarei-7a401385"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://t.me/A_Z_exe"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="mailto:Amirhosseinzarei.org@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/sponsors/A-z-exe"><img src="https://img.shields.io/badge/Sponsor-FF69B4?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
+
+<br/><br/>
+
+<a href="https://a-z-exe.github.io/de/"><img src="https://img.shields.io/badge/🇩🇪_Open_to_work_in_Germany-Remote_%26_Visa_Sponsorship-0f7a4d?style=for-the-badge" alt="Open to work in Germany — remote OK, visa sponsorship welcome" /></a>
+
+</div>
+
+<br/>
+
+<!-- ABOUT ME -->
+## About Me
+
+```python
+class AmirhosseinZarei:
+    def __init__(self):
+        self.handle = "A-z-exe"
+        self.name_fa = "امیرحسین زارعی"
+        self.role = "Head of Programming @ ART OF TODAY"
+        self.location = "Iran"
+        self.experience = "7+ years in IT, networking, Linux & cybersecurity"
+        self.availability = "Open to work in Germany (remote OK, visa sponsorship welcome)"
+        self.languages = ["فارسی (native)", "English (fluent)", "Deutsch (basic / technical)"]
+
+    @property
+    def skills(self):
+        return {
+            "languages": ["Python", "Kotlin", "C#", "Shell", "HTML/CSS/JS", "SQL"],
+            "android": ["Jetpack Compose", "Material 3", "VPNService", "Xray-core", "Split tunneling"],
+            "security": ["Bug Bounty", "Penetration Testing", "OSINT", "Android Security", "PC/SC Smart Card", "Reverse Engineering"],
+            "networking": ["Xray-core", "VLESS Reality", "VMess", "Trojan", "Shadowsocks", "Linux", "Active Directory"],
+            "devops": ["GitHub Actions", "PyInstaller", "NSIS", "MSIX", "Gradle", "CI/CD"],
+        }
+
+    @property
+    def featured_projects(self):
+        return {
+            "SchnellVPN": "Xray-core VPN client · Android · Windows · Linux",
+            "BBT OS": "Scope-gated Kali Linux bug-bounty workstation",
+            "SmartCardToolkit": "PC/SC smart-card inspector, simulator & spec generator",
+            "BugBountyToolkit": "Zero-dependency recon & security assessment toolkit",
+        }
+```
+
+> I build **real, shipped products** — not just prototypes: open-source apps with releases, CI/CD, automated tests, documentation and trilingual UI (**فارسی · English · Deutsch**).
 
 ---
 
-## 👋 About me
+<!-- CONTRIBUTION GRAPH -->
+<div align="center">
 
-I'm **Amirhossein Zarei** ([@A-z-exe](https://github.com/A-z-exe)), a software developer and security engineer with **7+ years** in IT, networking, Linux, Windows/Active Directory, cybersecurity, bug bounty and reverse engineering.
+## Contribution Graph
 
-- 🧭 **Head of Programming** at [ART OF TODAY](https://artoftoday.top/) — leading software products, IT infrastructure and cybersecurity for the studio and its clients
-- 🐍 **Python** automation, security tooling, CLI utilities and desktop apps
-- 🤖 **Android** development with **Kotlin & Jetpack Compose** (plus Xray-core / VPN internals)
-- 🔐 **Security & privacy engineering** — penetration testing, OSINT, smart-card / PC/SC, VPN clients, network tooling
-- 🌍 Trilingual products: **فارسی · English · Deutsch** (RTL + LTR)
-- 🇩🇪 **Open to work in Germany** — remote OK, visa sponsorship welcome. I work from Iran and collaborate with German teams in English and German.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/A-z-exe/A-z-exe/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/A-z-exe/A-z-exe/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/A-z-exe/A-z-exe/output/github-snake-dark.svg" />
+</picture>
 
-> **Hiring for Security Tooling, Android, Python, Network/Privacy or VPN products?**  
-> 📄 [German portfolio / Lebenslauf](https://a-z-exe.github.io/de/) · [English CV](https://a-z-exe.github.io/) · [فارسی](https://a-z-exe.github.io/fa/)  
-> ✉️ [Amirhosseinzarei.org@gmail.com](mailto:Amirhosseinzarei.org@gmail.com) · ✈️ [Telegram @A_Z_exe](https://t.me/A_Z_exe)
+</div>
 
 ---
 
 ## 🇩🇪 Für Auftraggeber in Deutschland
 
-**Amirhossein Zarei (A-z-exe)** ist **Head of Programming bei ART OF TODAY** und entwickelt seit über **7 Jahren** Software, Netzwerk- und Sicherheitslösungen. Schwerpunkte: **Python-Entwicklung**, **Android-Entwicklung (Kotlin, Jetpack Compose)**, **Security-Tooling**, **Penetration Testing / Bug Bounty**, **OSINT**, **VPN- und Xray-Entwicklung** sowie **Smart-Card-/PC/SC-Tooling**.
+**Amirhossein Zarei (A-z-exe)** ist **Head of Programming bei ART OF TODAY** und entwickelt seit über **7 Jahren** Software-, Netzwerk- und Sicherheitslösungen. Schwerpunkte: **Python-Entwicklung**, **Android-Entwicklung (Kotlin, Jetpack Compose)**, **Security-Tooling**, **Penetration Testing / Bug Bounty**, **OSINT**, **VPN- und Xray-Entwicklung** sowie **Smart-Card-/PC/SC-Tooling**.
 
 - ✅ **Verfügbar für:** Festanstellung oder Freelance in Deutschland (remote möglich, Visumsponsoring willkommen)
 - ✅ **Sprachen:** Deutsch (Grundkenntnisse, technisch), Englisch (fließend), Persisch (Muttersprache)
-- ✅ **Arbeitsweise:** lieferbare Open-Source-Projekte mit Releases, CI/CD, automatisierten Tests und Dokumentation — keine Prototypen
-- ✅ **Standort:** Iran (Bereit für Umzug nach Deutschland)
+- ✅ **Arbeitsweise:** lieferbare Open-Source-Projekte mit Releases, CI/CD, automatisierten Tests und Dokumentation
+- ✅ **Standort:** Iran (bereit für Umzug nach Deutschland)
 
-👉 **[Deutsches Portfolio & Lebenslauf ansehen](https://a-z-exe.github.io/de/)**  
-👉 **[Direkt per E-Mail Kontakt aufnehmen](mailto:Amirhosseinzarei.org@gmail.com?subject=Jobangebot%20aus%20Deutschland)**
+<div align="center">
+
+[**📄 Deutsches Portfolio & Lebenslauf**](https://a-z-exe.github.io/de/) · [**✉️ Jobangebot per E-Mail**](mailto:Amirhosseinzarei.org@gmail.com?subject=Jobangebot%20aus%20Deutschland)
+
+</div>
 
 ---
 
-## 🚀 Featured projects
+<!-- OPEN SOURCE IMPACT -->
+## Open Source Projects
 
-### 🛡️ SchnellVPN — Xray-core VPN client for Android · Windows · Linux
+<div align="center">
 
-<p>
-  <a href="https://github.com/A-z-exe/SchnellVPN/releases/latest"><img src="https://img.shields.io/github/v/release/A-z-exe/SchnellVPN?label=latest%20release" alt="Latest release"></a>
-  <a href="https://github.com/A-z-exe/SchnellVPN/actions/workflows/build.yml"><img src="https://github.com/A-z-exe/SchnellVPN/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <img src="https://img.shields.io/badge/platform-Android_%C2%B7_Windows_%C2%B7_Linux-green" alt="Android, Windows, Linux">
-  <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-7F52FF" alt="Kotlin">
-  <img src="https://img.shields.io/github/stars/A-z-exe/SchnellVPN?label=stars" alt="Stars">
-  <img src="https://img.shields.io/github/forks/A-z-exe/SchnellVPN?label=forks" alt="Forks">
-</p>
+### Public repositories with live releases & CI builds
 
-A **triple-platform VPN client** sharing one **Xray-core** engine — **VLESS (Reality / WS / gRPC / HTTPUpgrade / XHTTP)**, **VMess**, **Trojan** and **Shadowsocks**, real data-flow probing (no fake "connected"), smart server selection, automatic failover, multi-profile support, QR import, split tunneling / system proxy, hotspot sharing and in-app updates. UI in **فارسی / English / Deutsch**. Currently at **v1.7.31**, with per-ABI Android APKs, Windows installer + portable exe + Win7 build, Linux `.deb` + AppImage and CI on every tag.
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+| Project | Stars |
+|---------|:-----:|
+| [**SchnellVPN**](https://github.com/A-z-exe/SchnellVPN) | ![](https://img.shields.io/github/stars/A-z-exe/SchnellVPN?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+| [**BBT OS**](https://github.com/A-z-exe/bbt-os) | ![](https://img.shields.io/github/stars/A-z-exe/bbt-os?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+| [**SmartCardToolkit**](https://github.com/A-z-exe/SmartCardToolkit) | ![](https://img.shields.io/github/stars/A-z-exe/SmartCardToolkit?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+| [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | ![](https://img.shields.io/github/stars/A-z-exe/BugBountyToolkit?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+| [**dns-intel**](https://github.com/A-z-exe/dns-intel) | ![](https://img.shields.io/github/stars/A-z-exe/dns-intel?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+
+</td>
+<td width="50%">
+
+| Project | Stars |
+|---------|:-----:|
+| [**UnhideTool**](https://github.com/A-z-exe/UnhideTool) | ![](https://img.shields.io/github/stars/A-z-exe/UnhideTool?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+| [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | ![](https://img.shields.io/github/stars/A-z-exe/temp-mail-generator?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+| [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | ![](https://img.shields.io/github/stars/A-z-exe/AndroidPermissionChecker?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+| [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | ![](https://img.shields.io/github/stars/A-z-exe/bitcoin-key-educational-tool?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+| [**a-z-exe.github.io**](https://github.com/A-z-exe/a-z-exe.github.io) | ![](https://img.shields.io/github/stars/A-z-exe/a-z-exe.github.io?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+
+</td>
+</tr>
+</table>
+
+---
+
+## Recently Shipped
+
+- 🛡️ **[SchnellVPN v1.7.31](https://github.com/A-z-exe/SchnellVPN/releases/latest)** — Xray 26.12 flat-config fix, working Windows/Linux startup, fixed in-app updater, per-ABI Android APKs, Windows installer + portable + Win7, Linux `.deb` + AppImage
+- 🐞 **[BBT OS v2.8.2](https://github.com/A-z-exe/bbt-os/releases/latest)** — scope-gated Kali Linux overlay for bug-bounty recon, probing, safe PoCs and reporting
+- 🪪 **[SmartCardToolkit v1.0.2](https://github.com/A-z-exe/SmartCardToolkit/releases/latest)** — PC/SC card inspector/simulator, 1000+ card-model library and production spec-sheet generator
+- 🔐 **[BugBountyToolkit v2.6.0](https://github.com/A-z-exe/BugBountyToolkit/releases/latest)** — parallel recon, endpoint discovery, SSRF & rate-limit testing with zero dependencies
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+### Languages & Mobile
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### Security & Networking
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Xray-core](https://img.shields.io/badge/Xray--core-0f7a4d?style=for-the-badge&logo=v2ray&logoColor=white)
+![PC/SC](https://img.shields.io/badge/PC%2FSC-Smart_Card-6b7280?style=for-the-badge&logo=nfc&logoColor=white)
+![Bug Bounty](https://img.shields.io/badge/Bug_Bounty-FF5733?style=for-the-badge&logo=bugcrowd&logoColor=white)
+
+### Tools & Platforms
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+</div>
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=A-z-exe&theme=tokyonight&hide_border=true&background=0D1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub streak" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A-z-exe&theme=tokyonight" alt="GitHub stats" />
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A-z-exe&theme=github_dark" alt="Profile details" />
+
+</div>
+
+<details>
+<summary><b>More Stats</b></summary>
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A-z-exe&theme=github_dark" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=A-z-exe&theme=github_dark" alt="Most commit language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=A-z-exe&theme=github_dark&utcOffset=3.5" alt="Productive time" />
+
+</div>
+</details>
+
+---
+
+## My Products
+
+<div align="center">
+
+| | Product | Description |
+|:--:|---------|-------------|
+| 🛡️ | [**SchnellVPN**](https://github.com/A-z-exe/SchnellVPN) | Triple-platform Xray-core VPN client (Android · Windows · Linux) with real data-flow checks, smart server selection, failover and in-app updates. **Open Source · MIT** |
+| 🐞 | [**BBT OS**](https://github.com/A-z-exe/bbt-os) | Scope-gated Kali Linux bug-bounty workstation: recon, probing, safe exploit verification and reports in one overlay. **Open Source · MIT** |
+| 🪪 | [**SmartCardToolkit**](https://github.com/A-z-exe/SmartCardToolkit) | PC/SC smart-card inspector/simulator, 1000+ model card-ID library and production spec-sheet generator. **Open Source · MIT** |
+| 🔍 | [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Parallel recon, endpoint discovery, SSRF and rate-limit testing — Python-only, zero dependencies. **Open Source · MIT** |
+| 🌐 | [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS reconnaissance & asset discovery with WHOIS, CT logs, ASN lookup and monitoring. **Open Source · MIT** |
+| 👁️ | [**UnhideTool**](https://github.com/A-z-exe/UnhideTool) | Reveals hidden files & folders on Windows USB drives — فارسی / English / Deutsch UI, no admin needed. **Open Source · MIT** |
+| 📧 | [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email generator with smart verification-code extraction and real-time monitoring. **Open Source · MIT** |
+| 📱 | [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes `AndroidManifest.xml` permissions and calculates a privacy risk score. **Open Source · MIT** |
+| 🗂️ | [**a-z-exe.github.io**](https://a-z-exe.github.io/) | Personal portfolio and digital business card in English / Deutsch / فارسی — static HTML, no trackers. **Live** |
+
+</div>
+
+---
+
+## Featured Project — SchnellVPN
+
+<div align="center">
+
+<a href="https://github.com/A-z-exe/SchnellVPN/releases/latest"><img src="https://img.shields.io/github/v/release/A-z-exe/SchnellVPN?label=latest%20release&style=for-the-badge&labelColor=1a1b27&color=0f7a4d" alt="Latest release" /></a>
+<a href="https://github.com/A-z-exe/SchnellVPN/actions/workflows/build.yml"><img src="https://github.com/A-z-exe/SchnellVPN/actions/workflows/build.yml/badge.svg" alt="Build" /></a>
+<img src="https://img.shields.io/badge/platform-Android_%C2%B7_Windows_%C2%B7_Linux-green?style=for-the-badge" alt="Android, Windows, Linux" />
+
+</div>
+
+**SchnellVPN** is a **triple-platform VPN client** sharing one **Xray-core** engine — **VLESS (Reality / WS / gRPC / HTTPUpgrade / XHTTP)**, **VMess**, **Trojan** and **Shadowsocks**, real data-flow probing (no fake "connected"), smart server selection, automatic failover, multiple profiles, QR import, split tunneling / system proxy, hotspot sharing and in-app updates. UI in **فارسی / English / Deutsch**. Currently at **v1.7.31**, with per-ABI Android APKs, Windows installer + portable exe + Win7 build, Linux `.deb` + AppImage and CI on every tag.
 
 **[⬇️ Download latest](https://github.com/A-z-exe/SchnellVPN/releases/latest)** · **[💻 Source](https://github.com/A-z-exe/SchnellVPN)** · **[📄 Docs](https://a-z-exe.github.io/SchnellVPN/)** · **[🇩🇪 Deutsch](https://a-z-exe.github.io/SchnellVPN/de/)**
 
-**Stack:** `Kotlin` `Jetpack Compose` `Python` `Xray-core` `hev-socks5-tunnel` `GitHub Actions` `Material 3`
+---
+
+## Support My Work
+
+<div align="center">
+
+If you find my open-source work helpful, consider supporting me or starring my projects!
+
+<a href="https://github.com/sponsors/A-z-exe">
+  <img src="https://img.shields.io/badge/Sponsor-A-z-exe-FF69B4?style=for-the-badge&logo=githubsponsors&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/A-z-exe?tab=repositories"><img src="https://img.shields.io/badge/View_all_public_repositories-58a6ff?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</div>
 
 ---
 
-### 🐞 BBT OS — Kali Linux bug-bounty workstation
+<!-- QUOTE -->
+<div align="center">
 
-<p>
-  <a href="https://github.com/A-z-exe/bbt-os/releases/latest"><img src="https://img.shields.io/github/v/release/A-z-exe/bbt-os?label=latest%20release" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/platform-Kali_Linux-darkred" alt="Kali Linux">
-  <img src="https://img.shields.io/badge/languages-Shell_%2B_Python-orange" alt="Shell / Python">
-</p>
+### Random Dev Quote
 
-**BBT OS** (Bug Bounty Toolkit Edition) is an installable overlay that turns a stock **Kali Linux** system into a scope-gated bug-bounty workstation — ready on first boot. Not a forked ISO: it patches an existing Kali installation, keeps `ID=kali` intact and restores cleanly on demand. Every phase checks `scope.txt` before touching a target.
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-| Phase | Toolchain | Output |
-|---|---|---|
-| **Recon** | subfinder → httpx → katana → nuclei → amass → dnsx → naabu → gobuster → ffuf | attack-surface map &amp; directory tree |
-| **Probe** | dalfox → sqlmap → commix → nikto → wafw00f → arjun → whatweb | vulnerability triage report (CVSS v3.1) |
-| **Exploit** | bbt-exploit — template-driven safe PoC verification | evidence under `exploit/evidence/<host>-<template>/` |
-| **Report** | bbt-report.py — merges all stages | `report/findings.md` |
-
-Current release: **v2.8.2**. Includes web/recon, wireless (PMKID/SAE), Android (adb, apktool, jadx, frida, MobSF) and Windows/AD (Impacket, NetExec, Evil-WinRM, Responder, BloodHound.py) tooling.
-
-**[⬇️ Get BBT OS](https://github.com/A-z-exe/bbt-os)** · **[📄 Docs](https://a-z-exe.github.io/bbt-os/)** · **[📱 Termux install](https://github.com/A-z-exe/bbt-os#install-on-android-termux)**
-
-**Stack:** `Shell` `Python` `GTK` `nuclei` `dalfox` `sqlmap` `commix` `hydra` `hashcat` `wireshark/tshark` `metasploit`
+</div>
 
 ---
 
-### 🪪 SmartCardToolkit — PC/SC smart-card inspector, simulator &amp; spec generator
+<!-- FOOTER -->
+<div align="center">
 
-<p>
-  <a href="https://github.com/A-z-exe/SmartCardToolkit/releases/latest"><img src="https://img.shields.io/github/v/release/A-z-exe/SmartCardToolkit?label=latest%20release" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/platform-Windows-blue" alt="Windows">
-  <img src="https://img.shields.io/badge/python-3.10%2B-3776AB" alt="Python">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
-Professional **smart-card PC/SC toolkit**: a Tkinter **card inspector/simulator** for USB readers (e.g. ACS **ACR38**), a **data-driven library of 1000+ card models** (MIFARE, DESFire, JCOP/JavaCard, SIM/eUICC, PBOC/EMV, eID/transit) with honest confidence labels, and a **production spec-sheet generator** for ordering card batches. Pure-Python, stdlib-only core with a single-file Windows exe. Current release: **v1.0.2**.
+**Iran · Open to work in Germany (remote OK, visa sponsorship welcome)** | Head of Programming @ [ART OF TODAY](https://artoftoday.top/)
 
-**[⬇️ Download Windows exe](https://github.com/A-z-exe/SmartCardToolkit/releases/latest)** · **[💻 Source](https://github.com/A-z-exe/SmartCardToolkit)**
+[🌐 Website](https://a-z-exe.github.io/) · [🇩🇪 Deutsch](https://a-z-exe.github.io/de/) · [🇮🇷 فارسی](https://a-z-exe.github.io/fa/) · [✉️ Email](mailto:Amirhosseinzarei.org@gmail.com) · [✈️ Telegram](https://t.me/A_Z_exe)
 
-> ⚠️ Authorized use only — inspect cards you own or have written permission to test.
+<sub>Public projects only · Last updated by GitHub Actions</sub>
 
----
-
-## 📦 Open-source repositories
-
-A curated view of my **public** projects. Every link below goes to a public GitHub repository.
-
-### 🔐 Security, Networking &amp; VPN
-
-| Project | What it does | Stack | Latest |
-|---|---|---|---|
-| [**SchnellVPN**](https://github.com/A-z-exe/SchnellVPN) | Xray-core VPN client for Android · Windows · Linux with real data-flow checks, smart server selection, failover and in-app updates | `Kotlin` `Python` | [v1.7.31](https://github.com/A-z-exe/SchnellVPN/releases/latest) |
-| [**BBT OS**](https://github.com/A-z-exe/bbt-os) | Scope-gated Kali Linux overlay for bug-bounty recon, probing, safe PoCs and reporting | `Shell` `Python` | [v2.8.2](https://github.com/A-z-exe/bbt-os/releases/latest) |
-| [**SmartCardToolkit**](https://github.com/A-z-exe/SmartCardToolkit) | PC/SC smart-card inspector/simulator, 1000+ card-model library and production spec-sheet generator | `Python` | [v1.0.2](https://github.com/A-z-exe/SmartCardToolkit/releases/latest) |
-| [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | Parallel recon, endpoint discovery, SSRF and rate-limit testing — zero dependencies | `Python` | [v2.6.0](https://github.com/A-z-exe/BugBountyToolkit/releases/latest) |
-| [**dns-intel**](https://github.com/A-z-exe/dns-intel) | DNS recon &amp; asset discovery: WHOIS, subdomain brute-force, monitoring and certificate-transparency logs | `Python` | [v0.3.0](https://github.com/A-z-exe/dns-intel/releases/latest) |
-| [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | CLI that analyzes `AndroidManifest.xml` permissions, detects dangerous permissions and calculates a risk score | `Python` | [source](https://github.com/A-z-exe/AndroidPermissionChecker) |
-
-### 🖥️ Desktop, Privacy &amp; Web
-
-| Project | What it does | Stack | Link |
-|---|---|---|---|
-| [**UnhideTool**](https://github.com/A-z-exe/UnhideTool) | Reveals hidden files/folders on Windows USB drives without deleting anything; فارسی / English / Deutsch UI, no admin needed | `C#` `WinForms` | [v2.0.0](https://github.com/A-z-exe/UnhideTool/releases/latest) |
-| [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email generator with smart verification-code extraction and real-time monitoring | `Python` | [source](https://github.com/A-z-exe/temp-mail-generator) |
-| [**bitcoin-key-educational-tool**](https://github.com/A-z-exe/bitcoin-key-educational-tool) | Educational Bitcoin key/address tooling using local key generation and public APIs | `Python` | [source](https://github.com/A-z-exe/bitcoin-key-educational-tool) |
-| [**a-z-exe.github.io**](https://github.com/A-z-exe/a-z-exe.github.io) | Personal portfolio and digital business card in **English / Deutsch / فارسی** — static HTML, no trackers, no cookies | `HTML` | [Live](https://a-z-exe.github.io/) |
-
----
-
-## 🛠️ Tech stack &amp; skills
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Xray--core-VPN-0f7a4d?style=flat-square" alt="Xray-core">
-  <img src="https://img.shields.io/badge/PC%2FSC-Smart_Card-6b7280?style=flat-square" alt="PC/SC">
-</p>
-
-- **Languages:** Python, Kotlin, C#, Shell/Bash, HTML/CSS/JS, SQL
-- **Android:** Jetpack Compose, Material 3, VPNService, Xray-core integration, per-app split tunneling
-- **Security:** bug bounty, OSINT, recon automation, web/API testing, Android app analysis, smart-card / PC/SC, reverse engineering
-- **Infrastructure:** Linux, Windows Server / Active Directory, networking, VPN/proxy protocols, GitHub Actions CI/CD, PyInstaller, NSIS, MSIX, Gradle
-- **Languages spoken:** فارسی (native), English (fluent), Deutsch (basic / technical)
-
----
-
-## 📊 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=A-z-exe&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats for A-z-exe" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=A-z-exe&theme=tokyonight&hide_border=true&langs_count=6&count_private=false" alt="Top languages" width="48%">
-</p>
-
----
-
-## 🔗 Connect
-
-- 🌐 **Website:** [a-z-exe.github.io](https://a-z-exe.github.io/) · [🇩🇪 Deutsch](https://a-z-exe.github.io/de/) · [🇮🇷 فارسی](https://a-z-exe.github.io/fa/)
-- 💼 **LinkedIn:** [Amirhossein Zarei](https://www.linkedin.com/in/amirhossein-zarei-7a401385)
-- ✈️ **Telegram:** [@A_Z_exe](https://t.me/A_Z_exe) (direct) · [@SchnellVPN](https://t.me/SchnellVPN) (channel)
-- ✉️ **Email:** [Amirhosseinzarei.org@gmail.com](mailto:Amirhosseinzarei.org@gmail.com)
-- 🛡️ **SchnellVPN releases:** [Android / Windows / Linux](https://github.com/A-z-exe/SchnellVPN/releases)
-
-<p align="center">
-  <a href="https://github.com/sponsors/A-z-exe"><img src="https://img.shields.io/badge/Sponsor-A-z-exe-ff69b4?logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" height="34"></a>
-</p>
-
-<p align="center"><sub>❤️ If my open-source projects help you, consider starring them — it helps more developers and recruiters find my work.</sub></p>
+</div>
