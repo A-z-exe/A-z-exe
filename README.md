@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=AmirHossein%20Zarei&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Head%20of%20Programming%20%40%20ART%20OF%20TODAY%20%7C%20Python%20%26%20Kotlin%20Developer%20%7C%20Security%20Tooling%20%26%20VPN&descAlignY=54&descSize=17" width="100%"/>
+<img src="assets/banner.svg" alt="AmirHossein Zarei — Head of Programming @ ART OF TODAY | Python &amp; Kotlin Developer | Security Tooling &amp; VPN" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Python+%26+Android+Developer;Security+Tooling+%26+Bug+Bounty;Creator+of+SchnellVPN+and+BBT+OS;Head+of+Programming+%40+ART+OF+TODAY;Open+to+work+in+Germany+%E2%80%94+remote+OK)](https://github.com/A-z-exe)
 
@@ -268,7 +268,7 @@ If you find my open-source work helpful, consider supporting me or starring my p
 <!-- FOOTER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="assets/footer.svg" alt="Footer wave" width="100%"/>
 
 **Iran · Open to work in Germany (remote OK, visa sponsorship welcome)** | Head of Programming @ [ART OF TODAY](https://artoftoday.top/)
 
