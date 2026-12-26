@@ -57,6 +57,7 @@ profile = {
         "BBT OS": "Scope-gated Kali Linux bug-bounty workstation",
         "SmartCardToolkit": "PC/SC smart-card inspector, simulator & spec generator",
         "BugBountyToolkit": "Zero-dependency recon & security assessment toolkit",
+        "Sentinel (itsentry)": "Integrated EDR + SIEM + Honeypot platform for SMB networks",
     },
 }
 ```
@@ -117,6 +118,7 @@ profile = {
 | [**SmartCardToolkit**](https://github.com/A-z-exe/SmartCardToolkit) | ![](https://img.shields.io/github/stars/A-z-exe/SmartCardToolkit?style=flat-square&labelColor=1a1b27&color=58a6ff) |
 | [**BugBountyToolkit**](https://github.com/A-z-exe/BugBountyToolkit) | ![](https://img.shields.io/github/stars/A-z-exe/BugBountyToolkit?style=flat-square&labelColor=1a1b27&color=58a6ff) |
 | [**dns-intel**](https://github.com/A-z-exe/dns-intel) | ![](https://img.shields.io/github/stars/A-z-exe/dns-intel?style=flat-square&labelColor=1a1b27&color=58a6ff) |
+| [**Sentinel (itsentry)**](https://github.com/A-z-exe/itsentry) | ![](https://img.shields.io/github/stars/A-z-exe/itsentry?style=flat-square&labelColor=1a1b27&color=58a6ff) |
 
 </td>
 <td width="50%">
@@ -211,6 +213,7 @@ profile = {
 | 👁️ | [**UnhideTool**](https://github.com/A-z-exe/UnhideTool) | Reveals hidden files & folders on Windows USB drives — فارسی / English / Deutsch UI, no admin needed. **Open Source · MIT** |
 | 📧 | [**temp-mail-generator**](https://github.com/A-z-exe/temp-mail-generator) | Disposable email generator with smart verification-code extraction and real-time monitoring. **Open Source · MIT** |
 | 📱 | [**AndroidPermissionChecker**](https://github.com/A-z-exe/AndroidPermissionChecker) | Analyzes `AndroidManifest.xml` permissions and calculates a privacy risk score. **Open Source · MIT** |
+| 🕵️ | [**Sentinel (itsentry)**](https://github.com/A-z-exe/itsentry) | Integrated EDR + SIEM + Honeypot platform for SMB networks: Python agent (FIM, port-scan detection, safe response), FastAPI manager, React RTL dashboard, Telegram alerts, AI assistant & SOAR playbooks. **Open Source** |
 | 🗂️ | [**a-z-exe.github.io**](https://a-z-exe.github.io/) | Personal portfolio and digital business card in English / Deutsch / فارسی — static HTML, no trackers. **Live** |
 
 </div>
