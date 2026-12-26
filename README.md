@@ -140,6 +140,7 @@ profile = {
 ## Recently Shipped
 
 - 🛡️ **[SchnellVPN v1.7.31](https://github.com/A-z-exe/SchnellVPN/releases/latest)** — Xray 26.12 flat-config fix, working Windows/Linux startup, fixed in-app updater, per-ABI Android APKs, Windows installer + portable + Win7, Linux `.deb` + AppImage
+- 🕵️ **[Sentinel (itsentry) v1.0.2](https://github.com/A-z-exe/itsentry/releases/latest)** — integrated EDR + SIEM + Honeypot security platform: Python agent (FIM, port-scan detection, safe response), FastAPI manager, React RTL dashboard, Telegram alerts, AI assistant & SOAR playbooks
 - 🐞 **[BBT OS v2.8.2](https://github.com/A-z-exe/bbt-os/releases/latest)** — scope-gated Kali Linux overlay for bug-bounty recon, probing, safe PoCs and reporting
 - 🪪 **[SmartCardToolkit v1.0.2](https://github.com/A-z-exe/SmartCardToolkit/releases/latest)** — PC/SC card inspector/simulator, 1000+ card-model library and production spec-sheet generator
 - 🔐 **[BugBountyToolkit v2.6.0](https://github.com/A-z-exe/BugBountyToolkit/releases/latest)** — parallel recon, endpoint discovery, SSRF & rate-limit testing with zero dependencies
