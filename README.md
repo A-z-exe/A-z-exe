@@ -1,9 +1,9 @@
 <div align="center">
 
 <!-- HEADER -->
-<img src="assets/header.svg" alt="AmirHossein Zarei — Head of Programming @ ART OF TODAY | Python &amp; Kotlin Developer | Security Tooling &amp; VPN" width="100%"/>
+<img src="assets/header.svg" alt="AmirHossein Zarei — Network Security Specialist | Cybersecurity &amp; Penetration Testing" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Python+%26+Android+Developer;Security+Tooling+%26+Bug+Bounty;Creator+of+SchnellVPN+and+BBT+OS;Head+of+Programming+%40+ART+OF+TODAY;Open+to+work+in+Germany+%E2%80%94+remote+OK)](https://github.com/A-z-exe)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Network+Security+Specialist;Cybersecurity+%26+Penetration+Testing;Network+Security+%26+Security+Tooling;Python+%26+Android+Developer;Creator+of+SchnellVPN+and+BBT+OS;Head+of+Programming+%40+ART+OF+TODAY)](https://github.com/A-z-exe)
 
 <br/>
 
@@ -40,7 +40,8 @@ profile = {
     "handle": "A-z-exe",
     "name": "Amirhossein Zarei",
     "name_fa": "امیرحسین زارعی",
-    "role": "Head of Programming @ ART OF TODAY",
+    "role": "Network Security Specialist | Head of Programming @ ART OF TODAY",
+    "primary_specialization": "Network Security & Cybersecurity",
     "location": "Iran",
     "experience": "7+ years in IT, networking, Linux & cybersecurity",
     "availability": "Open to work in Germany (remote OK, visa sponsorship welcome)",
@@ -48,7 +49,7 @@ profile = {
     "skills": {
         "languages": ["Python", "Kotlin", "C#", "Shell", "HTML/CSS/JS", "SQL"],
         "android": ["Jetpack Compose", "Material 3", "VPNService", "Xray-core"],
-        "security": ["Bug Bounty", "Penetration Testing", "OSINT", "PC/SC Smart Card"],
+        "security": ["Network Security", "Cybersecurity", "Penetration Testing", "Bug Bounty", "OSINT", "PC/SC Smart Card"],
         "networking": ["Xray-core", "VLESS Reality", "VMess", "Trojan", "Shadowsocks"],
         "devops": ["GitHub Actions", "PyInstaller", "NSIS", "MSIX", "Gradle", "CI/CD"],
     },
